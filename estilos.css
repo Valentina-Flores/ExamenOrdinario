@@ -1,0 +1,47 @@
+
+.container
+{
+  display: flex;
+  grid-template-columns: 15px 15px 15px 15px;
+}
+
+.domino
+{
+  width: 100px;
+  height: 50px;
+  border: 2px solid black;
+  border-radius: 10px;
+  display: flex;
+  margin-right: 12px;
+}
+
+.separo 
+{
+  width: 50%;
+  height: 100%;
+  position: relative;
+  border-right: 2px solid black;
+}
+.separo2
+{
+    width: 50%;
+  height: 100%;
+  position: relative;
+}
+
+.punto {
+  width: 10px;
+  height: 10px;
+  background: black;
+  border-radius: 50%;
+  position: absolute;
+}
+
+.arriba-izq { top: 10px; left: 10px; }
+.arriba-der { top: 10px; right: 10px; }
+.abajo-izq {margin-top: 60%; left: 10px; }
+.abajo-der {margin-top: 60%;  right: 10px; }
+.medio-izq { top: 40%; left: 10px;}
+.medio-der { top: 40%; right: 10px;}
+.centro { top: 40%; left: 40%;}
+

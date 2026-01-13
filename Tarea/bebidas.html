@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bebidas - Mariscoss</title>
+    <link rel="stylesheet" href="estilos.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+  <div class="container">
+    <a class="navbar-brand" href="inicio.html">Mariscos Ramirez</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="barrafria.html">Barra Fría</a></li>
+        <li class="nav-item"><a class="nav-link" href="barracaliente.html">Barra Caliente</a></li>
+        <li class="nav-item"><a class="nav-link active" href="bebidas.html">Bebidas</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<header class="bg-light p-5 text-center">
+  <h1 class="display-5">Bebidas</h1>
+  <p class="lead">Refresca tu paladar con nuestras bebidas frías y cócteles especiales.</p>
+</header>
+
+
+<section class="container mt-5">
+  <h3 class="text-center mb-4">Bebidas destacadas</h3>
+  <div class="row">
+
+    <div class="col-md-4 mb-4">
+      <div class="card h-100">
+        <img src="img/m.jpg" class="card-img-top2" alt="Michelada">
+        <div class="card-body">
+          <h5 class="card-title">Michelada</h5>
+          <p class="card-text">Cerveza preparada con jugo de limón, sal y salsas.</p>
+          <p><strong>$90 MXN</strong></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="card h-100">
+        <img src="img/pc.jpg" class="card-img-top2" alt="Piña colada">
+        <div class="card-body">
+          <h5 class="card-title">Piña Colada</h5>
+          <p class="card-text">Combinación tropical de piña y coco.</p>
+          <p><strong>$110 MXN</strong></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="card h-100">
+        <img src="img/ah.jpg" class="card-img-top2" alt="Agua fresca">
+        <div class="card-body">
+          <h5 class="card-title">Agua fresca de horchata</h5>
+          <p class="card-text">Refrescante y dulce, ideal para acompañar cualquier platillo.</p>
+          <p><strong>$40 MXN</strong></p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<section class="container mt-5 mb-5">
+  <h3 class="text-center mb-4">Otras bebidas</h3>
+  <ul class="list-group list-group-flush">
+    <li class="list-group-item d-flex justify-content-between">Limonada <span>$45 MXN</span></li>
+    <li class="list-group-item d-flex justify-content-between">Naranjada <span>$45 MXN</span></li>
+    <li class="list-group-item d-flex justify-content-between">Coca-Cola <span>$35 MXN</span></li>
+    <li class="list-group-item d-flex justify-content-between">Cerveza clara <span>$70 MXN</span></li>
+  </ul>
+</section>
+
+
+<section class="container mb-5">
+  <h3 class="text-center mb-4">Nuestras bebidas más refrescantes</h3>
+  <div id="carouselBebidas" class="carousel slide" data-bs-ride="carousel">
+
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="img/l.jpg" class="d-block w-100" alt="Limonada">
+      </div>
+      <div class="carousel-item">
+        <img src="img/coct.jpeg" class="d-block w-100" alt="Cóctel">
+      </div>
+      <div class="carousel-item">
+        <img src="img/cer.jpg" class="d-block w-100" alt="Cerveza">
+      </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselBebidas" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselBebidas" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+
+  </div>
+</section>
+
+<footer class="bg-dark text-white text-center p-3">
+  © 2025 Mariscos Ramirez | Todos los derechos reservados
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

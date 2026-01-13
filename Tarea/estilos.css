@@ -1,0 +1,33 @@
+
+.carousel-item
+{
+
+    justify-content: center;
+    justify-items: center;
+
+}
+.card-img-top
+{
+    height: 350px;
+    width: 100px;
+}
+.card-img-top2
+{
+    height: 390px;
+    width: 100%;
+}
+.barr
+{
+
+    width: 90%;
+    height: 90%;
+}
+.inicio
+{
+    background-color: rgb(35, 41, 47);
+}
+
+.mb-4
+{
+    color: white;
+}
